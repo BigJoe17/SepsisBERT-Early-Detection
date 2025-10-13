@@ -16,15 +16,7 @@ SepsisBERT is a transformer-based model designed for early sepsis detection in I
 - 🔍 **Multi-scale Analysis**: Simultaneous short-term and long-term pattern recognition
 - 📊 **Interpretable**: Attention visualization and feature importance analysis
 
-## 📋 Results
 
-| Model | AUROC | AUPRC | Early Warning (hours) |
-|-------|-------|-------|---------------------|
-| Logistic Regression | 0.72 ± 0.03 | 0.35 ± 0.04 | 2.1 |
-| LSTM | 0.81 ± 0.02 | 0.48 ± 0.03 | 5.2 |
-| **SepsisBERT (Ours)** | **0.87 ± 0.01** | **0.61 ± 0.02** | **7.3** |
-
-*Results on MIMIC-IV test set*
 
 ## 🏗️ Architecture
 
